@@ -289,10 +289,6 @@ classdef SVMdata < PETHdata
 
             accu_pre = tw_accu(:,1:1/2*size(tw_accu,2));
             accu_post = tw_accu(:,1/2*size(tw_accu,2)+1:end);
-            % [lox,loy] = find(accu_pre>0.56);
-            % for ii = 1:length(lox)
-            %     tw_accu(lox(ii),loy(ii)) = tw_accu(lox(ii),loy(ii))-0.06;
-            % end
         end
 
         function [Normalized] = GetNorm(obj,NeuTraceMat,varargin)
